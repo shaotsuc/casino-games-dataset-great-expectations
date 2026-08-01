@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "fe373d93-3125-4b7f-ae38-41fd19b87207",
+      "name": "casino_games_asset"
+    },
+    "batch_definition": {
+      "id": "2e1e101e-d8b8-4f23-815c-79bf95af3776",
+      "name": "batch_definition"
+    },
+    "datasource": {
+      "id": "1d65aee0-01ae-41ae-a5a6-e264b7216a31",
+      "name": "casino_games_datasource"
+    }
+  },
+  "id": "1c8229d8-63c6-40a2-aa2a-a352a9c1ac65",
+  "name": "casino_games_validation_definition",
+  "suite": {
+    "id": "5f14a4b5-18f4-44e5-a445-db08d9648c6d",
+    "name": "casino_games_suite"
+  }
+}

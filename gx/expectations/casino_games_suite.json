@@ -1,0 +1,34 @@
+{
+  "expectations": [
+    {
+      "id": "3f3fc529-1158-4362-b6a3-92ca81138a63",
+      "kwargs": {
+        "column": "volatility",
+        "value_set": [
+          "Low",
+          "Medium",
+          "High",
+          "Very High"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_distinct_values_to_contain_set"
+    },
+    {
+      "id": "26ee43ae-6ba6-4b53-b4bc-024a7fc1dca6",
+      "kwargs": {
+        "column": "last_updated"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    }
+  ],
+  "id": "5f14a4b5-18f4-44e5-a445-db08d9648c6d",
+  "meta": {
+    "great_expectations_version": "1.19.1"
+  },
+  "name": "casino_games_suite",
+  "notes": null
+}

@@ -1,0 +1,14 @@
+{
+  "actions": [],
+  "id": "a5d16aed-d222-4720-9292-94a4b841bba6",
+  "name": "casino_games_checkpoint",
+  "result_format": {
+    "result_format": "COMPLETE"
+  },
+  "validation_definitions": [
+    {
+      "id": "1c8229d8-63c6-40a2-aa2a-a352a9c1ac65",
+      "name": "casino_games_validation_definition"
+    }
+  ]
+}
